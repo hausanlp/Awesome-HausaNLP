@@ -3,6 +3,7 @@
 
 - [Models](#models)
   - [Sentiment Analysis](https://huggingface.co/Davlan/naija-twitter-sentiment-afriberta-large)
+  - [Text-to-Speech](https://huggingface.co/adab-tech/murya-piper-hausa-tts) — Murya (WAXAL-Piper Hausa TTS), 8-voice multi-speaker, MIT licensed, ONNX/Piper, real-time on CPU. Powers [Murya](https://murya.ng), a Hausa voice assistant (speech, chat, translation, dictionary).
 
 
 <!--

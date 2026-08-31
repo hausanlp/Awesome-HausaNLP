@@ -4,6 +4,7 @@
 1. [Hausa Sentimemt Analysis Dataset](https://github.com/hausanlp/NaijaSenti) 
 2. [Hausa Visual Genome Dataset](https://github.com/hausanlp/HausaVisualGenome)
 3. [Hausa Corpus by Isa Dutse](https://github.com/ijdutse/hausa-corpus)
+4. [Robinson Hausa-English Lexicon (1914)](https://huggingface.co/datasets/adab-tech/murya-hausa-en-lexicon-robinson1914) — 20,628 English-Hausa word/phrase pairs from Robinson's 1914 dictionary, public domain.
 <!--
 
 ## Table Of Contents
